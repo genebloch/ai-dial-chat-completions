@@ -1,0 +1,10 @@
+# Virtual environment
+.venv/
+
+# Local HTTP request file
+requests.http
+
+# Python cache/bytecode
+__pycache__/
+*.pyc
+*.pyo
